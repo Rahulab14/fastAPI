@@ -1,4 +1,4 @@
-# FastAPI Gemini AI API
+# 🚀FastAPI Gemini AI API
 
 A simple REST API built with **FastAPI** that connects to **Google Gemini AI** and generates responses to user questions.
 
